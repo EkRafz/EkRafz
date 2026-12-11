@@ -4,10 +4,10 @@ CS student at the University of Trento, focused on AI and cybersecurity. Working
 
 **Currently building:**
 - 🛡️ Security writeups for [OverTheWire wargames](https://github.com/EkRafz/OverTheWire---Walkthroughs) and [CyLab/picoCTF](https://github.com/EkRafz/PicoCTF-CyLab---Walkthroughs), structured to explain the *why*, not just the solve.
-- 🧪 Hands-on infra projects: self-hosted [home server](https://github.com/EkRafz/Home-Server) (VPN, honeypot with ML learning, jellyfin, file sharing) with focus on security hardening.
+- 🧪 Hands-on infra projects: self-hosted [home server](https://github.com/EkRafz/Home-Server) (VPN, honeypot with ML learning, jellyfin, file sharing) with focus on security hardening, still in progress as I am currently trying to find a solution to CGNAT for the honeypot.
 
 **Background:**
-- Bachelor's in Computer Science, UniTN (DISI)
+- Bachelor's in Computer Science, UniTN (DISI) in progress
 - Fluent in Italian and English, conversational Urdu
 
 **Elsewhere:**
